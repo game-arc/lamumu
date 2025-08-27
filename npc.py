@@ -180,33 +180,3 @@ class NPC(AnimatedSprite):
             pg.draw.line(self.game.screen, 'orange', (100 * self.game.player.x, 100 * self.game.player.y),
                          (100 * self.x, 100 * self.y), 2)
 
-class WarriorNPC(NPC):
-    def __init__(self, game, path='resources/sprites/npc/warrior_teddy/0.png', pos=(10.5, 5.5), scale=0.6, shift=0.38, animation_time=180):
-        super().__init__(game, path, pos, scale, shift, animation_time)
-
-class CrabNPC(NPC):
-    def __init__(self, game, path='resources/sprites/npc/crab/0.png', pos=(10.5, 6.5), scale=0.3, shift=0.27, animation_time=250):
-        super().__init__(game, path, pos, scale, shift, animation_time)
-        self.attack_dist = 1.0
-        self.health = 150
-        self.attack_damage = 3
-        self.speed = 0.05
-        self.accuracy = 0.35
-
-class Succinct_CharNPC(NPC):
-    def __init__(self, game, path='resources/sprites/npc/succinct_char/0.png', pos=(10.5, 5.5), scale=0.6, shift=0.3, animation_time=210):
-        super().__init__(game, path, pos, scale, shift, animation_time)
-        self.attack_dist = 6
-        self.health = 200
-        self.attack_damage = 3
-        self.speed = 0.055
-        self.accuracy = 0.25
-
-class PwoofNPC(NPC):
-    def __init__(self, game, path='resources/sprites/npc/pwoof_doggo/0.png', pos=(10.5, 4.5), scale=0.7, shift=0.3, animation_time=230):
-        super().__init__(game, path, pos, scale, shift, animation_time)
-        self.attack_dist = 6
-        self.health = 200
-        self.attack_damage = 3
-        self.speed = 0.055
-        self.accuracy = 0.25
